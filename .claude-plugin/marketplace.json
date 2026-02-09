@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "webflow-custom",
+  "description": "Custom Webflow skills addressing common issues: element positioning, bulk text updates, page version management, reference matching, and more",
+  "owner": {
+    "name": "annahervey",
+    "email": "local@localhost"
+  },
+  "plugins": [
+    {
+      "name": "webflow-custom-skills",
+      "description": "Custom skills for Webflow: element positioning, bulk text replacer, page version manager, reference matcher, custom code injector, section cleanup, designer extension builder",
+      "author": {
+        "name": "annahervey"
+      },
+      "source": "./plugins/webflow-custom-skills",
+      "category": "productivity"
+    }
+  ]
+}

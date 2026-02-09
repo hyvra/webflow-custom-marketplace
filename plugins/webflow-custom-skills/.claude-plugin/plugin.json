@@ -1,0 +1,6 @@
+{
+  "name": "webflow-custom-skills",
+  "description": "Custom Webflow skills addressing common issues: element positioning, bulk text updates, page version management, reference matching, custom code injection, section cleanup, and designer extension building",
+  "version": "1.0.0",
+  "skills": "./skills/"
+}
